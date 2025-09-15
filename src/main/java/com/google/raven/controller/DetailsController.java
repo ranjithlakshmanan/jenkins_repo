@@ -11,6 +11,7 @@ public class DetailsController {
 
     @GetMapping("/getDetails")
     private ResponseEntity<String> getDetails() {
+
         return ResponseEntity.ok("Return Details");
     }
 }
